@@ -30,6 +30,10 @@
 	path = BBSSL
 	url = https://github.com/renova-r/BBSSL
 	branch = renova-0.1.0.9001
+[submodule "BCDating"]
+	path = BCDating
+	url = https://github.com/renova-r/BCDating
+	branch = renova-0.9.8.9001
 [submodule "BHH2"]
 	path = BHH2
 	url = https://github.com/renova-r/BHH2

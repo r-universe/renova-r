@@ -102,6 +102,10 @@
 	path = JRF
 	url = https://github.com/renova-r/JRF
 	branch = renova-0.1.4.9001
+[submodule "MASSTIMATE"]
+	path = MASSTIMATE
+	url = https://github.com/renova-r/MASSTIMATE
+	branch = renova-2.0.1.9001
 [submodule "MBCluster.Seq"]
 	path = MBCluster.Seq
 	url = https://github.com/renova-r/MBCluster.Seq
@@ -126,6 +130,10 @@
 	path = NPS
 	url = https://github.com/renova-r/NPS
 	branch = renova-1.1.9001
+[submodule "OBMbpkg"]
+	path = OBMbpkg
+	url = https://github.com/renova-r/OBMbpkg
+	branch = renova-1.0.0.9001
 [submodule "OpenMPController"]
 	path = OpenMPController
 	url = https://github.com/renova-r/OpenMPController
@@ -374,6 +382,10 @@
 	path = jiebaRD
 	url = https://github.com/renova-r/jiebaRD
 	branch = renova-0.1.9001
+[submodule "kdist"]
+	path = kdist
+	url = https://github.com/renova-r/kdist
+	branch = renova-0.2.9001
 [submodule "kdpee"]
 	path = kdpee
 	url = https://github.com/renova-r/kdpee

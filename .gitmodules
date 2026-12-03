@@ -42,14 +42,34 @@
 	path = BLRPM
 	url = https://github.com/renova-r/BLRPM
 	branch = renova-1.0.9001
+[submodule "BRETIGEA"]
+	path = BRETIGEA
+	url = https://github.com/renova-r/BRETIGEA
+	branch = renova-1.0.3.9001
 [submodule "BTYDplus"]
 	path = BTYDplus
 	url = https://github.com/renova-r/BTYDplus
 	branch = renova-1.2.0.9002
+[submodule "BioCircos"]
+	path = BioCircos
+	url = https://github.com/renova-r/BioCircos
+	branch = renova-0.3.4.9001
 [submodule "BoolFilter"]
 	path = BoolFilter
 	url = https://github.com/renova-r/BoolFilter
 	branch = renova-1.0.0.9001
+[submodule "CDVineCopulaConditional"]
+	path = CDVineCopulaConditional
+	url = https://github.com/renova-r/CDVineCopulaConditional
+	branch = renova-0.1.1.9001
+[submodule "CIplot"]
+	path = CIplot
+	url = https://github.com/renova-r/CIplot
+	branch = renova-1.0.9001
+[submodule "Cluster.OBeu"]
+	path = Cluster.OBeu
+	url = https://github.com/renova-r/Cluster.OBeu
+	branch = renova-1.2.3.9001
 [submodule "CorBin"]
 	path = CorBin
 	url = https://github.com/renova-r/CorBin
@@ -66,6 +86,10 @@
 	path = DMwR2
 	url = https://github.com/renova-r/DMwR2
 	branch = renova-0.0.2.9001
+[submodule "DTDA.cif"]
+	path = DTDA.cif
+	url = https://github.com/renova-r/DTDA.cif
+	branch = renova-1.0.2.9001
 [submodule "DiscriMiner"]
 	path = DiscriMiner
 	url = https://github.com/renova-r/DiscriMiner
@@ -94,10 +118,22 @@
 	path = Fahrmeir
 	url = https://github.com/renova-r/Fahrmeir
 	branch = renova-2016.5.31.9001
+[submodule "GIFTr"]
+	path = GIFTr
+	url = https://github.com/renova-r/GIFTr
+	branch = renova-0.1.0.9001
+[submodule "GRCdata"]
+	path = GRCdata
+	url = https://github.com/renova-r/GRCdata
+	branch = renova-1.0.9001
 [submodule "GenKern"]
 	path = GenKern
 	url = https://github.com/renova-r/GenKern
 	branch = renova-1.2.60.9001
+[submodule "HDclust"]
+	path = HDclust
+	url = https://github.com/renova-r/HDclust
+	branch = renova-1.0.4.9001
 [submodule "Interpol"]
 	path = Interpol
 	url = https://github.com/renova-r/Interpol
@@ -150,6 +186,10 @@
 	path = PKPDmodels
 	url = https://github.com/renova-r/PKPDmodels
 	branch = renova-0.3.2.9001
+[submodule "POCRE"]
+	path = POCRE
+	url = https://github.com/renova-r/POCRE
+	branch = renova-0.6.0.9001
 [submodule "POUMM"]
 	path = POUMM
 	url = https://github.com/renova-r/POUMM
@@ -165,6 +205,18 @@
 [submodule "PakPMICS2014HH"]
 	path = PakPMICS2014HH
 	url = https://github.com/renova-r/PakPMICS2014HH
+	branch = renova-0.1.0.9001
+[submodule "PakPMICS2018bh"]
+	path = PakPMICS2018bh
+	url = https://github.com/renova-r/PakPMICS2018bh
+	branch = renova-0.1.0.9001
+[submodule "PakPMICS2018fs"]
+	path = PakPMICS2018fs
+	url = https://github.com/renova-r/PakPMICS2018fs
+	branch = renova-0.1.0.9001
+[submodule "PakPMICS2018hh"]
+	path = PakPMICS2018hh
+	url = https://github.com/renova-r/PakPMICS2018hh
 	branch = renova-0.1.0.9001
 [submodule "QuasiSeq"]
 	path = QuasiSeq
@@ -182,6 +234,10 @@
 	path = RSvgDevice
 	url = https://github.com/renova-r/RSvgDevice
 	branch = renova-0.6.4.4.9002
+[submodule "RZigZag"]
+	path = RZigZag
+	url = https://github.com/renova-r/RZigZag
+	branch = renova-0.2.1.9001
 [submodule "RaProR"]
 	path = RaProR
 	url = https://github.com/renova-r/RaProR
@@ -206,6 +262,10 @@
 	path = SamplerCompare
 	url = https://github.com/renova-r/SamplerCompare
 	branch = renova-1.3.4.9001
+[submodule "SigOptR"]
+	path = SigOptR
+	url = https://github.com/renova-r/SigOptR
+	branch = renova-0.0.1.9001
 [submodule "SparkR"]
 	path = SparkR
 	url = https://github.com/renova-r/SparkR
@@ -218,10 +278,22 @@
 	path = TESS
 	url = https://github.com/renova-r/TESS
 	branch = renova-2.1.2.9001
+[submodule "TMDb"]
+	path = TMDb
+	url = https://github.com/renova-r/TMDb
+	branch = renova-1.1.9001
+[submodule "TSMN"]
+	path = TSMN
+	url = https://github.com/renova-r/TSMN
+	branch = renova-1.0.0.9001
 [submodule "TSdbi"]
 	path = TSdbi
 	url = https://github.com/renova-r/TSdbi
 	branch = renova-2017.4.1.9001
+[submodule "UniIsoRegression"]
+	path = UniIsoRegression
+	url = https://github.com/renova-r/UniIsoRegression
+	branch = renova-0.0.0.9001
 [submodule "VIF"]
 	path = VIF
 	url = https://github.com/renova-r/VIF
@@ -238,6 +310,10 @@
 	path = adaptMT
 	url = https://github.com/renova-r/adaptMT
 	branch = renova-1.0.0.9001
+[submodule "adwordsR"]
+	path = adwordsR
+	url = https://github.com/renova-r/adwordsR
+	branch = renova-0.3.1.9001
 [submodule "allan"]
 	path = allan
 	url = https://github.com/renova-r/allan
@@ -258,6 +334,10 @@
 	path = assertive.base
 	url = https://github.com/renova-r/assertive.base
 	branch = renova-0.0.9.9001
+[submodule "autoRasch"]
+	path = autoRasch
+	url = https://github.com/renova-r/autoRasch
+	branch = renova-0.2.2.9001
 [submodule "batade"]
 	path = batade
 	url = https://github.com/renova-r/batade

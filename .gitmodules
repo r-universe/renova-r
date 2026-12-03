@@ -337,7 +337,7 @@
 [submodule "autoRasch"]
 	path = autoRasch
 	url = https://github.com/renova-r/autoRasch
-	branch = renova-0.2.2.9001
+	branch = renova-0.2.2.9002
 [submodule "batade"]
 	path = batade
 	url = https://github.com/renova-r/batade
@@ -389,7 +389,7 @@
 [submodule "checkpoint"]
 	path = checkpoint
 	url = https://github.com/renova-r/checkpoint
-	branch = renova-1.0.2.9001
+	branch = renova-1.0.2.9002
 [submodule "clusteval"]
 	path = clusteval
 	url = https://github.com/renova-r/clusteval
@@ -453,7 +453,7 @@
 [submodule "flan"]
 	path = flan
 	url = https://github.com/renova-r/flan
-	branch = renova-1.0.9001
+	branch = renova-1.0.9002
 [submodule "forecastSNSTS"]
 	path = forecastSNSTS
 	url = https://github.com/renova-r/forecastSNSTS
@@ -533,7 +533,7 @@
 [submodule "jeek"]
 	path = jeek
 	url = https://github.com/renova-r/jeek
-	branch = renova-1.1.1.9001
+	branch = renova-1.1.1.9002
 [submodule "jiebaRD"]
 	path = jiebaRD
 	url = https://github.com/renova-r/jiebaRD

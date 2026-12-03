@@ -342,6 +342,10 @@
 	path = batade
 	url = https://github.com/renova-r/batade
 	branch = renova-0.1.9001
+[submodule "bender"]
+	path = bender
+	url = https://github.com/renova-r/bender
+	branch = renova-0.1.1.9001
 [submodule "bgmm"]
 	path = bgmm
 	url = https://github.com/renova-r/bgmm
@@ -358,10 +362,34 @@
 	path = biogram
 	url = https://github.com/renova-r/biogram
 	branch = renova-1.6.3.9001
+[submodule "blink"]
+	path = blink
+	url = https://github.com/renova-r/blink
+	branch = renova-1.1.0.9001
+[submodule "brlrmr"]
+	path = brlrmr
+	url = https://github.com/renova-r/brlrmr
+	branch = renova-0.1.7.9001
+[submodule "calcUnique"]
+	path = calcUnique
+	url = https://github.com/renova-r/calcUnique
+	branch = renova-0.1.2.9001
+[submodule "ccmm"]
+	path = ccmm
+	url = https://github.com/renova-r/ccmm
+	branch = renova-1.0.9001
+[submodule "censusr"]
+	path = censusr
+	url = https://github.com/renova-r/censusr
+	branch = renova-0.0.4.9001
 [submodule "cggd"]
 	path = cggd
 	url = https://github.com/renova-r/cggd
 	branch = renova-0.8.9001
+[submodule "checkpoint"]
+	path = checkpoint
+	url = https://github.com/renova-r/checkpoint
+	branch = renova-1.0.2.9001
 [submodule "clusteval"]
 	path = clusteval
 	url = https://github.com/renova-r/clusteval
@@ -374,10 +402,26 @@
 	path = colortools
 	url = https://github.com/renova-r/colortools
 	branch = renova-0.1.5.9001
+[submodule "complexplus"]
+	path = complexplus
+	url = https://github.com/renova-r/complexplus
+	branch = renova-2.1.9001
+[submodule "cspec"]
+	path = cspec
+	url = https://github.com/renova-r/cspec
+	branch = renova-0.1.2.9001
 [submodule "datastepr"]
 	path = datastepr
 	url = https://github.com/renova-r/datastepr
 	branch = renova-0.0.2.9001
+[submodule "diffee"]
+	path = diffee
+	url = https://github.com/renova-r/diffee
+	branch = renova-1.1.0.9001
+[submodule "dtp"]
+	path = dtp
+	url = https://github.com/renova-r/dtp
+	branch = renova-0.1.0.9001
 [submodule "effectFusion"]
 	path = effectFusion
 	url = https://github.com/renova-r/effectFusion
@@ -406,10 +450,22 @@
 	path = fgpt
 	url = https://github.com/renova-r/fgpt
 	branch = renova-2.3.9001
+[submodule "flan"]
+	path = flan
+	url = https://github.com/renova-r/flan
+	branch = renova-1.0.9001
+[submodule "forecastSNSTS"]
+	path = forecastSNSTS
+	url = https://github.com/renova-r/forecastSNSTS
+	branch = renova-1.3.0.9001
 [submodule "fuzzyFDR"]
 	path = fuzzyFDR
 	url = https://github.com/renova-r/fuzzyFDR
 	branch = renova-1.0.9001
+[submodule "gainML"]
+	path = gainML
+	url = https://github.com/renova-r/gainML
+	branch = renova-0.1.0.9001
 [submodule "genpwr"]
 	path = genpwr
 	url = https://github.com/renova-r/genpwr
@@ -442,6 +498,10 @@
 	path = het.test
 	url = https://github.com/renova-r/het.test
 	branch = renova-0.1.9001
+[submodule "highmean"]
+	path = highmean
+	url = https://github.com/renova-r/highmean
+	branch = renova-3.0.9001
 [submodule "hmeasure"]
 	path = hmeasure
 	url = https://github.com/renova-r/hmeasure
@@ -462,10 +522,18 @@
 	path = iptools
 	url = https://github.com/renova-r/iptools
 	branch = renova-0.7.2.9002
+[submodule "italy"]
+	path = italy
+	url = https://github.com/renova-r/italy
+	branch = renova-0.1.0.9001
 [submodule "ivprobit"]
 	path = ivprobit
 	url = https://github.com/renova-r/ivprobit
 	branch = renova-1.1.9001
+[submodule "jeek"]
+	path = jeek
+	url = https://github.com/renova-r/jeek
+	branch = renova-1.1.1.9001
 [submodule "jiebaRD"]
 	path = jiebaRD
 	url = https://github.com/renova-r/jiebaRD
@@ -478,6 +546,10 @@
 	path = kdpee
 	url = https://github.com/renova-r/kdpee
 	branch = renova-1.0.0.9001
+[submodule "kriens"]
+	path = kriens
+	url = https://github.com/renova-r/kriens
+	branch = renova-0.1.9001
 [submodule "laercio"]
 	path = laercio
 	url = https://github.com/renova-r/laercio
@@ -571,6 +643,10 @@
 	path = pwr2
 	url = https://github.com/renova-r/pwr2
 	branch = renova-1.0.9001
+[submodule "qfasar"]
+	path = qfasar
+	url = https://github.com/renova-r/qfasar
+	branch = renova-1.2.1.9001
 [submodule "rdd"]
 	path = rdd
 	url = https://github.com/renova-r/rdd
@@ -663,6 +739,10 @@
 	path = spi
 	url = https://github.com/renova-r/spi
 	branch = renova-1.1.9001
+[submodule "stablespec"]
+	path = stablespec
+	url = https://github.com/renova-r/stablespec
+	branch = renova-0.3.0.9001
 [submodule "survMisc"]
 	path = survMisc
 	url = https://github.com/renova-r/survMisc

@@ -389,7 +389,7 @@
 [submodule "checkpoint"]
 	path = checkpoint
 	url = https://github.com/renova-r/checkpoint
-	branch = renova-1.0.2.9003
+	branch = renova-1.0.3
 [submodule "clusteval"]
 	path = clusteval
 	url = https://github.com/renova-r/clusteval

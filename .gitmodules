@@ -45,7 +45,7 @@
 [submodule "BRETIGEA"]
 	path = BRETIGEA
 	url = https://github.com/renova-r/BRETIGEA
-	branch = renova-1.0.3.9002
+	branch = renova-1.0.3.9003
 [submodule "BTYDplus"]
 	path = BTYDplus
 	url = https://github.com/renova-r/BTYDplus
